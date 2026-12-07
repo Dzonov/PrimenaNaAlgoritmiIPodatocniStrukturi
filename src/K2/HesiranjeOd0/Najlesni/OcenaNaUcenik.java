@@ -6,7 +6,7 @@ Imenik
 Ocenki na ucenici: Se vnesuvaat N parovi (ime, ocena) i potoa se bara ocena za dadeno ime.
 Ako ne postoi, se pecati deka ne e pronajden.
 */
-public class putGet {
+public class OcenaNaUcenik {
     public static void main(String [] args) {
         Scanner scanner = new Scanner(System.in);
         int n = scanner.nextInt();
